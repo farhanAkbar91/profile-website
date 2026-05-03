@@ -1,0 +1,62 @@
+{
+  "nav": {
+    "home": "Inicio",
+    "about": "Acerca de",
+    "skills": "Habilidades",
+    "projects": "Proyectos",
+    "contact": "Contacto"
+  },
+  "hero": {
+    "title1": "Inicializando",
+    "title2": "Redes Neuronales",
+    "title3": "...",
+    "subtitle": "Estudiante de Sistemas de Información. Cerrando la brecha entre la Ciencia de Datos, la Física y las Humanidades.",
+    "btn_projects": "Ver Protocolos",
+    "btn_contact": "Establecer Conexión"
+  },
+  "about": {
+    "title1": "Identidad",
+    "title2": "Central",
+    "p1": "Como una entidad híbrida que combina la creatividad humana con la escala computacional, me especializo en diseñar sistemas inteligentes que se adaptan, aprenden y evolucionan en tiempo real.",
+    "p2": "Mi directiva principal es diseñar redes neuronales robustas, optimizar algoritmos para la máxima eficiencia e implementar modelos de aprendizaje automático escalables para resolver desafíos operativos complejos.",
+    "stat1_value": "10+",
+    "stat1_label": "Modelos Implementados",
+    "stat2_value": "99.9%",
+    "stat2_label": "Precisión del Sistema"
+  },
+  "skills": {
+    "title1": "Especificaciones",
+    "title2": "Técnicas"
+  },
+  "projects": {
+    "title1": "Protocolos",
+    "title2": "Ejecutados",
+    "items": {
+      "chatbot": {
+        "title": "Bot de Mentoría con IA",
+        "desc": "Un asistente digital basado en Telegram diseñado para facilitar la mentoría en competencias y proporcionar un centro de información. Aprovecha la IA como guardián para evaluar y filtrar solicitudes de mentoría de manera eficiente."
+      },
+      "stellar": {
+        "title": "Clasificación de Objetos SDSS",
+        "desc": "Un sistema de aprendizaje automático capaz de clasificar con precisión objetos celestes (Galaxia, Estrella, Cuásar) utilizando datos SDSS. Presenta una arquitectura desacoplada con una API backend y un frontend interactivo."
+      },
+      "ml_fundamentals": {
+        "title": "Fundamentos y Prototipos de ML",
+        "desc": "Un viaje de aprendizaje estructurado y terreno de creación de prototipos para proyectos de Machine Learning. Se centra en algoritmos centrales, ingeniería de datos y estudios de casos aplicados desde los fundamentos hasta los prototipos en etapa inicial."
+      }
+    },
+    "card_link": "Leer Datacore"
+  },
+  "contact": {
+    "title1": "Iniciar",
+    "title2": "Apretón de manos",
+    "subtitle": "¿Listo para integrar? Haga ping a mi servidor para discutir posibles colaboraciones, actualizaciones del sistema o diseños arquitectónicos.",
+    "form_name": "Tu Identidad (Nombre)",
+    "form_email": "Canal de Comunicación (Correo)",
+    "form_message": "Carga útil (Mensaje)",
+    "btn_submit": "Transmitir Datos"
+  },
+  "footer": {
+    "text": "© 2026 CYBORG.AI. Todos los sistemas operativos."
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "nav": {
+    "home": "Startseite",
+    "about": "Über mich",
+    "skills": "Fähigkeiten",
+    "projects": "Projekte",
+    "contact": "Kontakt"
+  },
+  "hero": {
+    "title1": "Initialisiere",
+    "title2": "Neuronale Netze",
+    "title3": "...",
+    "subtitle": "Wirtschaftsinformatik-Student. Überbrückt die Lücke zwischen Data Science, Physik und Geisteswissenschaften.",
+    "btn_projects": "Protokolle anzeigen",
+    "btn_contact": "Verbindung herstellen"
+  },
+  "about": {
+    "title1": "Kern",
+    "title2": "Identität",
+    "p1": "Als hybride Entität, die menschliche Kreativität mit rechnerischer Skalierung verbindet, bin ich auf die Architektur intelligenter Systeme spezialisiert, die sich in Echtzeit anpassen, lernen und weiterentwickeln.",
+    "p2": "Meine primäre Richtlinie ist es, robuste neuronale Netze zu entwerfen, Algorithmen für maximale Effizienz zu optimieren und skalierbare maschinelle Lernmodelle bereitzustellen, um komplexe betriebliche Herausforderungen zu lösen.",
+    "stat1_value": "10+",
+    "stat1_label": "Modelle bereitgestellt",
+    "stat2_value": "99.9%",
+    "stat2_label": "Systemgenauigkeit"
+  },
+  "skills": {
+    "title1": "Technische",
+    "title2": "Spezifikationen"
+  },
+  "projects": {
+    "title1": "Ausgeführte",
+    "title2": "Protokolle",
+    "items": {
+      "chatbot": {
+        "title": "KI-Mentoring-Bot",
+        "desc": "Ein auf Telegram basierender digitaler Assistent, der das Wettbewerbs-Mentoring erleichtern und einen Informations-Hub bieten soll. Nutzt KI als Gatekeeper, um Mentoring-Anfragen effizient zu bewerten und zu filtern."
+      },
+      "stellar": {
+        "title": "SDSS-Himmelsobjektklassifizierung",
+        "desc": "Ein maschinelles Lernsystem, das in der Lage ist, Himmelsobjekte (Galaxie, Stern, Quasar) anhand von SDSS-Daten genau zu klassifizieren. Verfügt über eine entkoppelte Architektur mit einem Backend-API und einem interaktiven Frontend."
+      },
+      "ml_fundamentals": {
+        "title": "ML Grundlagen & Prototypen",
+        "desc": "Eine strukturierte Lernreise und ein Prototyping-Bereich für Machine-Learning-Projekte. Konzentriert sich auf Kernalgorithmen, Data Engineering und angewandte Fallstudien von den Grundlagen bis zu frühen Prototypen."
+      }
+    },
+    "card_link": "Datacore lesen"
+  },
+  "contact": {
+    "title1": "Handshake",
+    "title2": "initiieren",
+    "subtitle": "Bereit zur Integration? Pingen Sie meinen Server an, um mögliche Kooperationen, System-Upgrades oder Architekturdesigns zu besprechen.",
+    "form_name": "Ihre Identität (Name)",
+    "form_email": "Kommunikationskanal (E-Mail)",
+    "form_message": "Nutzlast (Nachricht)",
+    "btn_submit": "Daten übertragen"
+  },
+  "footer": {
+    "text": "© 2026 CYBORG.AI. Alle Systeme betriebsbereit."
+  }
+}

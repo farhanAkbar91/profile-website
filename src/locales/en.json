@@ -1,0 +1,62 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "skills": "Skills",
+    "projects": "Projects",
+    "contact": "Contact"
+  },
+  "hero": {
+    "title1": "Initializing",
+    "title2": "Neural Networks",
+    "title3": "...",
+    "subtitle": "IS Student. Bridging the gap between Data Science, Physics, and the Humanities.",
+    "btn_projects": "View Protocols",
+    "btn_contact": "Establish Connection"
+  },
+  "about": {
+    "title1": "Core",
+    "title2": "Identity",
+    "p1": "As a hybrid entity combining human creativity with computational scale, I specialize in architecting intelligent systems that adapt, learn, and evolve in real-time.",
+    "p2": "My primary directive is to design robust neural networks, optimize algorithms for maximum efficiency, and deploy scalable machine learning models to solve complex operational challenges.",
+    "stat1_value": "10+",
+    "stat1_label": "Models Deployed",
+    "stat2_value": "99.9%",
+    "stat2_label": "System Accuracy"
+  },
+  "skills": {
+    "title1": "Technical",
+    "title2": "Specs"
+  },
+  "projects": {
+    "title1": "Executed",
+    "title2": "Protocols",
+    "items": {
+      "chatbot": {
+        "title": "AI Mentoring Bot",
+        "desc": "A Telegram-based digital assistant designed to facilitate competition mentoring and provide an information hub. Leverages AI as a gatekeeper to evaluate and filter mentoring requests efficiently."
+      },
+      "stellar": {
+        "title": "SDSS Sky Object Classification",
+        "desc": "A machine learning system capable of accurately classifying celestial objects (Galaxy, Star, Quasar) using SDSS data. Features a decoupled architecture with a backend API and interactive frontend."
+      },
+      "ml_fundamentals": {
+        "title": "ML Fundamentals & Prototypes",
+        "desc": "A structured learning journey and prototyping ground for Machine Learning projects. Focuses on core algorithms, data engineering, and applied case studies from fundamentals to early-stage prototypes."
+      }
+    },
+    "card_link": "Read Datacore"
+  },
+  "contact": {
+    "title1": "Initiate",
+    "title2": "Handshake",
+    "subtitle": "Ready to integrate? Ping my server to discuss potential collaborations, system upgrades, or architectural designs.",
+    "form_name": "Your Identity (Name)",
+    "form_email": "Comms Channel (Email)",
+    "form_message": "Payload (Message)",
+    "btn_submit": "Transmit Data"
+  },
+  "footer": {
+    "text": "© 2026 CYBORG.AI. All systems operational."
+  }
+}

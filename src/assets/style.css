@@ -1,0 +1,25 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --color-background: #F0F8FF;
+    --color-primary: #007BFF;
+    --color-secondary: #A9A9A9;
+    --color-text: #000000;
+  }
+  
+  html.dark {
+    --color-background: #121212;
+    --color-primary: #FF0000;
+    --color-secondary: #5A5A5A;
+    --color-text: #FFFFFF;
+  }
+
+  body {
+    @apply bg-background text-text transition-colors duration-500 font-sans;
+  }
+}

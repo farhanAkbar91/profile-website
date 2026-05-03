@@ -1,0 +1,62 @@
+{
+  "nav": {
+    "home": "Beranda",
+    "about": "Tentang",
+    "skills": "Keahlian",
+    "projects": "Proyek",
+    "contact": "Kontak"
+  },
+  "hero": {
+    "title1": "Menginisialisasi",
+    "title2": "Jaringan Saraf",
+    "title3": "...",
+    "subtitle": "Mahasiswa Sistem Informasi. Menjembatani kesenjangan antara Data Science, Fisika, dan Humaniora.",
+    "btn_projects": "Lihat Protokol",
+    "btn_contact": "Bangun Koneksi"
+  },
+  "about": {
+    "title1": "Identitas",
+    "title2": "Inti",
+    "p1": "Sebagai entitas hibrida yang menggabungkan kreativitas manusia dengan skala komputasi, saya berspesialisasi dalam merancang sistem cerdas yang beradaptasi, belajar, dan berevolusi secara real-time.",
+    "p2": "Arahan utama saya adalah merancang jaringan saraf yang kuat, mengoptimalkan algoritma untuk efisiensi maksimum, dan menerapkan model machine learning yang dapat diskalakan untuk memecahkan tantangan operasional yang kompleks.",
+    "stat1_value": "10+",
+    "stat1_label": "Model Diterapkan",
+    "stat2_value": "99.9%",
+    "stat2_label": "Akurasi Sistem"
+  },
+  "skills": {
+    "title1": "Spesifikasi",
+    "title2": "Teknis"
+  },
+  "projects": {
+    "title1": "Protokol",
+    "title2": "Dieksekusi",
+    "items": {
+      "chatbot": {
+        "title": "Bot Mentoring AI",
+        "desc": "Asisten digital berbasis Telegram yang dirancang untuk memfasilitasi mentoring kompetisi dan menyediakan pusat informasi. Memanfaatkan AI sebagai penjaga gerbang untuk mengevaluasi dan menyaring permintaan mentoring secara efisien."
+      },
+      "stellar": {
+        "title": "Sistem End-to-End SDSS",
+        "desc": "Sistem machine learning yang mampu mengklasifikasikan objek langit secara akurat (Galaksi, Bintang, Quasar) menggunakan data SDSS. Memiliki arsitektur decoupled dengan backend API dan frontend interaktif."
+      },
+      "ml_fundamentals": {
+        "title": "Dasar-Dasar ML & Prototipe",
+        "desc": "Perjalanan belajar terstruktur dan tempat pembuatan prototipe untuk proyek Machine Learning. Berfokus pada algoritma inti, rekayasa data, dan studi kasus terapan dari dasar hingga prototipe tahap awal."
+      }
+    },
+    "card_link": "Baca Datacore"
+  },
+  "contact": {
+    "title1": "Mulai",
+    "title2": "Jabat Tangan",
+    "subtitle": "Siap untuk berintegrasi? Ping server saya untuk mendiskusikan potensi kolaborasi, peningkatan sistem, atau desain arsitektur.",
+    "form_name": "Identitas Anda (Nama)",
+    "form_email": "Saluran Komunikasi (Email)",
+    "form_message": "Muatan (Pesan)",
+    "btn_submit": "Kirim Data"
+  },
+  "footer": {
+    "text": "© 2026 CYBORG.AI. Semua sistem beroperasi."
+  }
+}
